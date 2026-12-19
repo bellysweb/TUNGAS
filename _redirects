@@ -1,0 +1,8 @@
+# Cloudflare Pages redirects
+# Add path-based redirects here if needed.
+#
+# Notes:
+# - _redirects supports relative URL paths only (not full https:// host rules).
+# - Hash/fragment redirects (e.g. /#about) are not supported here.
+# - For www -> apex redirects, configure this in Cloudflare Pages custom domains
+#   (or Cloudflare Redirect Rules).
